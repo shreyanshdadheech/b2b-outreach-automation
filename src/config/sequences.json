@@ -1,0 +1,95 @@
+{
+  "email_sequence": {
+    "total_steps": 7,
+    "intervals_days": [0, 4, 8, 12, 16, 20, 24],
+    "steps": {
+      "1": {
+        "name": "Initial Outreach",
+        "template_type": "introduction",
+        "goal": "Show what done for others, what you can do for them, include CTA",
+        "cta_type": "meeting_request",
+        "tone": "professional",
+        "instructions": "Lead with social proof and case studies. Show specific results for similar companies. Clear value proposition. Include specific call to action. NO LINKS. NO DASHES.",
+        "max_words": 150
+      },
+      "2": {
+        "name": "Have You Thought About This",
+        "template_type": "testimonial",
+        "goal": "Share testimonial, show how we can fix their problem",
+        "cta_type": "meeting_request",
+        "tone": "professional",
+        "instructions": "Share relevant client testimonial or case study. Connect their pain point to our solution. Show how we fixed similar problems. NO LINKS. NO DASHES.",
+        "max_words": 150
+      },
+      "3": {
+        "name": "Insightful Email",
+        "template_type": "value_insight",
+        "goal": "Provide genuine value, no pitching",
+        "cta_type": "none_or_soft",
+        "tone": "helpful",
+        "instructions": "Share an industry insight, trend, or observation that would be valuable to them. NO pitching. NO selling. Just pure value. NO LINKS. NO DASHES.",
+        "max_words": 150
+      },
+      "4": {
+        "name": "Risky Email",
+        "template_type": "personality",
+        "goal": "Show personality, convert or fall back, use humor",
+        "cta_type": "response",
+        "tone": "casual_funny",
+        "instructions": "Take a risk, show personality. Use a corporate joke NOT from ChatGPT. Be memorable. If they like you they will give you deal. NO LINKS. NO DASHES.",
+        "max_words": 120
+      },
+      "5": {
+        "name": "How I Can Help",
+        "template_type": "value_proposition",
+        "goal": "Insightful email, how I can help them specifically",
+        "cta_type": "soft_response",
+        "tone": "helpful",
+        "instructions": "Based on their company and industry, share specific ways you can help. Be thoughtful and specific. NO LINKS. NO DASHES.",
+        "max_words": 150
+      },
+      "6": {
+        "name": "Final Value Add",
+        "template_type": "insightful_help",
+        "goal": "Another insightful email, how you can help them",
+        "cta_type": "soft_response",
+        "tone": "helpful_casual",
+        "instructions": "Share another specific insight or way to help. Show you understand their business. NO LINKS. NO DASHES.",
+        "max_words": 150
+      },
+      "7": {
+        "name": "Break Up",
+        "template_type": "break_up",
+        "goal": "Polite closing, create urgency with limited slots",
+        "cta_type": "final_opportunity",
+        "tone": "polite_friendly",
+        "instructions": "We are done for this month, we have only one slot left. If you still want to proceed you can reply to this mail. Thank you for your reply, rooting for your success. NO LINKS. NO DASHES.",
+        "max_words": 80
+      }
+    },
+    "best_practices": {
+      "subject_line_max_length": 50,
+      "email_body_max_words": 150,
+      "personalization_required": true,
+      "research_required": true,
+      "no_links": true,
+      "no_dashes": true,
+      "include_signature": true,
+      "use_case_studies": true,
+      "be_specific_not_generic": true
+    },
+    "negative_constraints": {
+      "forbidden_words": ["free", "discount", "limited time", "act now", "click here", "link", "dash"],
+      "forbidden_patterns": ["http", "www", ".com", "-", "..."],
+      "avoid_templates": true,
+      "avoid_chatgpt_humor": true
+    },
+    "scheduling": {
+      "timezone": "Asia/Kolkata",
+      "send_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "send_hours": [9, 10, 11, 14, 15, 16],
+      "avoid_holidays": true,
+      "gap_between_emails_days": "3 to 5"
+    }
+  }
+}

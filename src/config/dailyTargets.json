@@ -1,0 +1,39 @@
+{
+  "targets": {
+    "email": {
+      "daily_extraction_target": 500,
+      "minimum_new_leads": 100,
+      "sources": ["europagesuk"],
+      "enabled": true
+    },
+    "whatsapp": {
+      "daily_extraction_target": 200,
+      "minimum_new_leads": 100,
+      "sources": [],
+      "enabled": false
+    }
+  },
+  "schedules": {
+    "scraping": {
+      "start_time": "09:00",
+      "end_time": "18:00",
+      "timezone": "Asia/Kolkata",
+      "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
+    },
+    "email_sending": {
+      "start_time": "09:00",
+      "end_time": "17:00",
+      "timezone": "Asia/Kolkata",
+      "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "batch_size": 50,
+      "delay_between_emails_ms": 1000
+    }
+  },
+  "limits": {
+    "max_parallel_scrapers": 3,
+    "max_retries": 3,
+    "timeout_ms": 30000,
+    "rate_limit_delay_ms": 2000
+  },
+  "last_updated": "2025-01-24"
+}

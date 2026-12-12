@@ -1,0 +1,17 @@
+{
+  "whatsappMessages": {
+    "categories": {
+      "Medical & Dentistry": "quick question ive noticed most medical clinics lose 20 to 30% of inbound leads simply because calls and whatsapp messages arent handled instantly during busy hours how are you currently capturing and following up missed patient enquiries",
+      "Logistics & Services": "quick observation most logistics and transport companies lose revenue not from lack of demand but from delayed responses to enquiries and manual follow ups how are you currently handling and tracking incoming cargo or service requests",
+      "Property & Real Estate": "quick question ive noticed most real estate businesses lose 20 to 30% of tenant or buyer leads simply because enquiries arent handled instantly during property visits how are you currently capturing and following up missed enquiries",
+      "Professional & B2B Services": "im seeing a pattern with b2b service firms growth stalls once founders become the bottleneck for lead qualification and follow ups curious whats currently manual in your sales or ops process that shouldnt be",
+      "Local & Home Services": "quick observation most home service companies lose 20 to 30% of inbound leads simply because calls and whatsapp messages arent handled instantly during site visits how are you currently capturing and following up missed enquiries",
+      "Restaurants & Hospitality": "quick question ive noticed most restaurants and hospitality businesses lose customers not from lack of demand but from missed reservations late replies and unmanaged enquiries how are you currently handling bookings and follow ups",
+      "Salon & Beauty": "quick observation most salons lose repeat revenue not from lack of demand but from missed dms late replies and no show bookings how are appointments and follow ups handled right now"
+    },
+    "followUps": {
+      "1": "the reason im asking were helping businesses automate lead capture and follow ups so every missed enquiry turns into a booked job automatically without hiring another receptionist if nothing changes this season what usually happens to your booking volume",
+      "2": "might be off base usually companies speak to us when theyre tired of revenue depending on who picks up the phone if this isnt a priority right now ill close the loop otherwise happy to share how others fixed this in under 2 weeks"
+    }
+  }
+}

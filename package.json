@@ -1,0 +1,63 @@
+{
+  "name": "outreach-automation-system",
+  "version": "2.0.0",
+  "description": "Lead scraping + AI sequences + automated outreach (SQLite-based)",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "init-db": "node src/bootstrap/database.js",
+    "db:status": "node src/bootstrap/database.js --status",
+    "db:reset": "node src/bootstrap/database.js --reset",
+    "config:status": "node src/bootstrap/config.js",
+    "config:validate": "node -e \"const {validateConfig}=require('./src/bootstrap/config'); console.log(validateConfig())\"",
+    "scrape": "node lead_scraper.js",
+    "send": "node email_sender.js",
+    "sequences:generate": "node src/services/sequenceService.js",
+    "export": "node src/utils/export.js",
+    "backup": "node src/utils/backup.js",
+    "ollama:status": "node src/bootstrap/ollama.js --status",
+    "ollama:start": "node src/bootstrap/ollama.js --start",
+    "progress": "node -e \"const sm=require('./src/orchestration/stateManager').getStateManager(); console.log(JSON.stringify(sm.getTodayProgress(), null, 2));\"",
+    "summary": "node -e \"const sm=require('./src/orchestration/stateManager').getStateManager(); console.log(JSON.stringify(sm.getSummary(), null, 2));\"",
+    "stats": "node -e \"const db=require('./src/db/sqlite').db; console.log(db.getSize())\"",
+    "test:services": "node src/services/testServices.js",
+    "check:replies": "node -e \"const s=require('./src/services/replyChecker'); s.getReplyChecker().checkForReplies().then(r=>console.log(JSON.stringify(r,null,2)))\"",
+    "kuwaitlocal": "node run.js --source kuwaitlocal",
+    "yellowpageskuwait": "node run.js --source yellowpageskuwait",
+    "yellouae": "node run.js --source yellouae",
+    "yellowpagesuae": "node run.js --source yellowpagesuae",
+    "yellowpagesqatar": "node run.js --source yellowpagesqatar",
+    "yellowpagesbahrain": "node run.js --source yellowpagesbahrain",
+    "arablocalsaudi": "node run.js --source arablocalsaudi",
+    "arablocaluae": "node run.js --source arablocaluae",
+    "qataryp": "node run.js --source qataryp",
+    "omanyp": "node run.js --source omanyp",
+    "gcc": "node run.js --region GCC",
+    "test:bahrain": "node test-bahrain.js"
+  },
+  "keywords": [
+    "scraping",
+    "automation",
+    "leads",
+    "outreach",
+    "ollama",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@googleapis/sheets": "^13.0.1",
+    "@supabase/supabase-js": "^2.39.0",
+    "adm-zip": "^0.5.16",
+    "better-sqlite3": "^9.2.2",
+    "dotenv": "^17.2.3",
+    "node-cron": "^3.0.3",
+    "ollama": "^0.5.0",
+    "playwright": "^1.57.0",
+    "whois": "^2.16.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  }
+}

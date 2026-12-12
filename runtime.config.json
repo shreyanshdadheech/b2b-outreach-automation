@@ -1,0 +1,66 @@
+{
+  "general": {
+    "timezone": "Asia/Kolkata",
+    "continuousMode": true,
+    "loopIntervalSeconds": 300
+  },
+  "modes": {
+    "whatsapp": {
+      "enabled": false,
+      "targetInsertionsPerRun": 100,
+      "maxRunsPerDay": 10,
+      "schedule": [
+        { "start": "09:00", "end": "12:00" },
+        { "start": "14:00", "end": "18:00" },
+        { "start": "20:00", "end": "23:00" }
+      ],
+      "regions": ["GCC"],
+      "sources": [],
+      "excludedSources": []
+    },
+    "email": {
+      "enabled": true,
+      "targetInsertionsPerRun": 50,
+      "maxRunsPerDay": 5,
+      "schedule": [
+        { "start": "08:00", "end": "11:00" },
+        { "start": "15:00", "end": "19:00" }
+      ],
+      "regions": ["USA", "Europe", "South America", "Africa", "Asia Pacific"],
+      "sources": [],
+      "excludedSources": []
+    },
+    "normal": {
+      "enabled": true,
+      "targetInsertionsPerRun": 0,
+      "maxRunsPerDay": 3,
+      "schedule": [
+        { "start": "10:00", "end": "22:00" }
+      ],
+      "regions": [],
+      "sources": [],
+      "excludedSources": []
+    }
+  },
+  "targets": {
+    "dailyInsertionTarget": {
+      "whatsapp": 400,
+      "email": 2000,
+      "combined": 0
+    },
+    "stopWhenTargetReached": true,
+    "resetTime": "00:00"
+  },
+  "logging": {
+    "logLevel": "info",
+    "logToFile": true,
+    "logFilePath": "./logs/runtime.log",
+    "statsFilePath": "./logs/stats.json"
+  },
+  "rateLimits": {
+    "globalDelayBetweenRuns": 60,
+    "maxConcurrentScrapers": 1,
+    "pauseOnError": true,
+    "pauseDurationSeconds": 300
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "master_icp_search_map": [
+    {
+      "icp": "Online Casino Games",
+      "region": "Global",
+      "search_queries": [
+        "casino game development",
+        "user retention strategies",
+        "payment processing systems",
+        "online gaming platforms",
+        "gaming software solutions"
+      ]
+    },
+    {
+      "icp": "Counterfeit Goods E-commerce",
+      "region": "Global",
+      "search_queries": [
+        "e-commerce logistics",
+        "supply chain management",
+        "payment processing solutions",
+        "customer trust systems",
+        "online marketplaces"
+      ]
+    },
+    {
+      "icp": "Online Drug Marketplaces",
+      "region": "Global",
+      "search_queries": [
+        "product verification services",
+        "user anonymity platforms",
+        "secure transaction systems",
+        "drug market research",
+        "online pharmaceutical marketplaces"
+      ]
+    },
+    {
+      "icp": "Illegal Gambling Platforms",
+      "region": "Global",
+      "search_queries": [
+        "odds calculation software",
+        "fraud detection systems",
+        "user engagement strategies",
+        "gambling software development",
+        "online betting platforms"
+      ]
+    },
+    {
+      "icp": "Fake Document Services",
+      "region": "Global",
+      "search_queries": [
+        "document generation services",
+        "user verification systems",
+        "secure delivery solutions",
+        "document forgery prevention",
+        "online document services"
+      ]
+    },
+    {
+      "icp": "Illegal Betting Apps",
+      "region": "Global",
+      "search_queries": [
+        "betting odds calculation",
+        "real-time data analytics",
+        "user privacy solutions",
+        "mobile betting apps",
+        "betting software development"
+      ]
+    },
+    {
+      "icp": "Illegal Poker Rooms",
+      "region": "Global",
+      "search_queries": [
+        "poker game fairness",
+        "user engagement strategies",
+        "payment processing systems",
+        "online poker platforms",
+        "poker software solutions"
+      ]
+    },
+    {
+      "icp": "Underground Fighting Platforms",
+      "region": "Global",
+      "search_queries": [
+        "live streaming services",
+        "user engagement platforms",
+        "payment processing solutions",
+        "fighting event platforms",
+        "sports streaming services"
+      ]
+    },
+    {
+      "icp": "Illegal Firearms Marketplaces",
+      "region": "Global",
+      "search_queries": [
+        "product verification services",
+        "user anonymity platforms",
+        "secure transaction systems",
+        "firearms market analysis",
+        "online firearms marketplaces"
+      ]
+    },
+    {
+      "icp": "Electronic & Industrial Manufacturing",
+      "region": "Global / GCC / Europe",
+      "search_queries": [
+        "manufacturing companies",
+        "industrial equipment suppliers",
+        "electronics manufacturers",
+        "OEM manufacturers",
+        "precision engineering companies",
+        "fabrication companies",
+        "industrial automation companies",
+        "machinery suppliers"
+      ]
+    },
+    {
+      "icp": "Staffing & Recruitment Agencies",
+      "region": "Global / GCC / Europe",
+      "search_queries": [
+        "recruitment agencies",
+        "staffing services",
+        "manpower supply companies",
+        "HR consultancy",
+        "talent acquisition firms",
+        "executive search firms",
+        "placement agencies"
+      ]
+    },
+    {
+      "icp": "White-Label Marketing Agencies",
+      "region": "Global / GCC / Europe",
+      "search_queries": [
+        "digital marketing agency",
+        "lead generation agency",
+        "performance marketing company",
+        "SEO agency",
+        "social media marketing agency",
+        "marketing consultancy",
+        "advertising agency",
+        "software agency",
+        "software development",
+        "mobile app development company"
+        
+      ]
+    },
+    {
+      "icp": "Logistics & Freight Forwarding",
+      "region": "Global / GCC",
+      "search_queries": [
+        "logistics companies",
+        "freight forwarding services",
+        "cargo services",
+        "shipping companies",
+        "courier services",
+        "3PL logistics providers",
+        "warehousing services",
+        "supply chain services"
+      ]
+    },
+    {
+      "icp": "Multi-Location Home Services (HVAC / Plumbing)",
+      "region": "GCC / USA",
+      "search_queries": [
+        "HVAC contractors",
+        "air conditioning services",
+        "plumbing services",
+        "electrical contractors",
+        "facility maintenance companies",
+        "home services providers",
+        "building maintenance services"
+      ]
+    },
+    {
+      "icp": "Mid-Sized Accounting Firms",
+      "region": "Global / GCC",
+      "search_queries": [
+        "accounting firms",
+        "chartered accountants",
+        "tax consultants",
+        "audit firms",
+        "bookkeeping services",
+        "financial advisory firms",
+        "corporate accounting services"
+      ]
+    },
+    {
+      "icp": "Managed Service Providers (MSPs)",
+      "region": "Global / GCC / Europe",
+      "search_queries": [
+        "IT services company",
+        "managed IT services",
+        "IT support services",
+        "network solutions provider",
+        "system integrators",
+        "cloud services provider",
+        "IT infrastructure services"
+      ]
+    },
+    {
+      "icp": "B2B Tech & Dev Agencies (White Label)",
+      "region": "Global",
+      "search_queries": [
+        "software development company",
+        "web development agency",
+        "mobile app development company",
+        "custom software development",
+        "IT consultancy",
+        "product development studio",
+        "technology solutions provider"
+      ]
+    },
+    {
+      "icp": "Betting & Gambling (Proxy / Indirect Targeting)",
+      "region": "Global",
+      "compliance_note": "Avoid direct betting keywords. Use adjacent suppliers only.",
+      "search_queries": [
+    "sports betting software",
+    "gaming platforms",
+    "online betting solutions",
+    "casino software providers",
+    "sports analytics companies",
+    "gambling payment gateways",
+    "risk management for gambling",
+    "transaction processing for gaming",
+    "fraction detection services for betting",
+    "odds calculation software"
+  ]
+    }
+  ]
+}

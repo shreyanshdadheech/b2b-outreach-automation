@@ -1,0 +1,91 @@
+{
+  "cookies": [
+    {
+      "name": "aws-waf-token",
+      "value": "42f9396d-1e12-4821-bed1-00b2b2a8477c:CQoAkOxmPfUOAAAA:K6iAOD5pM3ljsIitDzjvU2bVE2slxInVvUWIcb6DmnYuL7x73ew9M186UJggB/58ZWcNiB73QsvkakLf7Fq9qKQ9yyJSO83Q2PxKX/Wt4fQNkrSC/kUWSVyh+hg5sPurGk1ZqhO9Gfvo33G4JPRXzhmH4CECemsddSCvJkWFmn1gpHKnfWrWXnEZygPj5wRDgk7M5As+BeqEXcX+R850",
+      "domain": ".www.europages.co.uk",
+      "path": "/",
+      "expires": 1769610780,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ab_testing_variants_v2",
+      "value": "%7B%22company-tile-to-new-tab%22%3A%7B%22name%22%3A%22treatment%22%2C%22dimension%22%3A%22wlwTestGroup11%22%2C%22active%22%3Atrue%2C%22expiry%22%3A1769869980%7D%7D",
+      "domain": "www.europages.co.uk",
+      "path": "/",
+      "expires": 1774449181.701521,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "language",
+      "value": "en",
+      "domain": "www.europages.co.uk",
+      "path": "/",
+      "expires": 1771857181.701681,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ufs_session_id",
+      "value": "bb74378281fba1f5",
+      "domain": "www.europages.co.uk",
+      "path": "/",
+      "expires": 1800369181.70172,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "wlw_search_term",
+      "value": "product%20verification%20services",
+      "domain": "www.europages.co.uk",
+      "path": "/",
+      "expires": 1769272381.701753,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "wlw_search_type",
+      "value": "companies",
+      "domain": "www.europages.co.uk",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.europages.co.uk",
+      "localStorage": [
+        {
+          "name": "awswaf_token_refresh_timestamp",
+          "value": "1769265170409"
+        },
+        {
+          "name": "aws_waf_token_challenge_attempts",
+          "value": "{\"attempts\":1,\"lastAttemptTimestamp\":1769265169167}"
+        },
+        {
+          "name": "awswaf_captcha_solve_timestamp",
+          "value": "1769265180553"
+        },
+        {
+          "name": "awswaf_session_storage",
+          "value": "null"
+        },
+        {
+          "name": "aws_waf_referrer",
+          "value": "{\"referrer\":\"https://www.europages.co.uk/en/search?q=product%20verification%20services\"}"
+        }
+      ]
+    }
+  ]
+}

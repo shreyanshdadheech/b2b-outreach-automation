@@ -1,0 +1,801 @@
+{
+  "sources": {
+    "kuwaitlocal": {
+      "name": "KuwaitLocal",
+      "enabled": false,
+      "region": "GCC",
+      "country": "Kuwait",
+      "baseUrl": "https://kuwaitlocal.com",
+      "type": "whatsapp",
+      "delay": {
+        "min": 2000,
+        "max": 4000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Medical & Dentistry": [
+          "Clinics",
+          "Dentists",
+          "Diagnostics",
+          "Physio",
+          "Dentistry",
+          "Medical",
+          "Doctor",
+          "Health Care",
+          "Hospitals",
+          "Hospitals and Clinics"
+        ],
+        "Logistics & Services": [
+          "Logistics",
+          "3PL",
+          "Cargo",
+          "Courier",
+          "Transport",
+          "Relocation",
+          "Logistic Service",
+          "Logistic Services"
+        ],
+        "Property & Real Estate": [
+          "Real Estate",
+          "Property Management",
+          "Chalet",
+          "Rental",
+          "Real Estate Brokers"
+        ],
+        "Professional & B2B Services": [
+          "Law",
+          "Legal",
+          "Accounting",
+          "Consultancy",
+          "Finance",
+          "B2B",
+          "Business B2B"
+        ],
+        "Local & Home Services": [
+          "HVAC",
+          "Plumbing",
+          "Home Services",
+          "Cleaning",
+          "Janitorial",
+          "Air Conditioning",
+          "Contractor",
+          "Handy Man",
+          "Handyman",
+          "Repairs",
+          "Service Providers"
+        ],
+        "Restaurants & Hospitality": [
+          "Restaurant",
+          "Food",
+          "Coffee",
+          "Pizza",
+          "Hotels",
+          "Resorts",
+          "Hospitality"
+        ],
+        "Salon & Beauty": [
+          "Salon",
+          "Beauty",
+          "Spa",
+          "Personal Care"
+        ]
+      },
+      "excludedCategories": ["india", "indian"]
+    },
+    "yellowpageskuwait": {
+      "name": "YellowPages Kuwait",
+      "enabled": false,
+      "region": "GCC",
+      "country": "Kuwait",
+      "baseUrl": "https://kuwaitlisting.com",
+      "type": "whatsapp",
+      "delay": {
+        "min": 2000,
+        "max": 4000
+      },
+      "maxCompanies": 2000,
+      "categories": {
+        "Medical & Dentistry": [
+          "clinics",
+          "dental-clinics",
+          "healthcare-medical",
+          "hospitals",
+          "medical-equipment",
+          "ministry-clinics",
+          "ministry-hospitals",
+          "pharmacies"
+        ],
+        "Logistics & Services": [
+          "courier-parcel-service",
+          "delivery-service",
+          "logistics",
+          "packers-movers",
+          "shipping",
+          "transportation"
+        ],
+        "Property & Real Estate": [
+          "real-estate"
+        ],
+        "Professional & B2B Services": [
+          "accountants",
+          "business-advisory",
+          "business-consultants",
+          "business-networking",
+          "consultancy",
+          "corporate-gifts",
+          "engineers",
+          "financial-services",
+          "insurance",
+          "investment-companies",
+          "marketing",
+          "media",
+          "money-exchange",
+          "public-relations-office",
+          "recruitment-specialists"
+        ],
+        "Technology & Software": [
+          "computer-consultancy",
+          "computer-maintenance",
+          "information-technology",
+          "internet-services",
+          "network-solutions",
+          "software-solutions",
+          "telecommunication",
+          "web-design"
+        ],
+        "Construction & Industrial": [
+          "aluminium-companies",
+          "building-maintanence",
+          "building-suppliers",
+          "construction-company",
+          "electrical-contractors",
+          "electrical-mechanical",
+          "engineering",
+          "industrial-equipment",
+          "iron-works",
+          "manufacturing-companies",
+          "marble-factory",
+          "oil",
+          "oil-field-equipment-suppliers",
+          "petroleum-industry",
+          "steel-products"
+        ]
+      },
+      "excludedCategories": ["india", "indian"]
+    },
+    "yellowpagesusa": {
+      "name": "YellowPages USA",
+      "enabled": false,
+      "region": "USA",
+      "country": "United States",
+      "baseUrl": "https://yellowpages.com",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 50,
+      "categories": {},
+      "excludedCategories": []
+    },
+    "yelp": {
+      "name": "Yelp",
+      "enabled": false,
+      "region": "USA",
+      "country": "United States",
+      "baseUrl": "https://yelp.com",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 50,
+      "categories": {},
+      "excludedCategories": []
+    },
+    "manta": {
+      "name": "Manta",
+      "enabled": false,
+      "region": "USA",
+      "country": "United States",
+      "baseUrl": "https://manta.com",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 50,
+      "categories": {},
+      "excludedCategories": []
+    },
+    "hotfrog": {
+      "name": "Hotfrog",
+      "enabled": false,
+      "region": "USA",
+      "country": "United States",
+      "baseUrl": "https://hotfrog.com",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 50,
+      "categories": {},
+      "excludedCategories": []
+    },
+    "bbb": {
+      "name": "BBB (Better Business Bureau)",
+      "enabled": false,
+      "region": "USA",
+      "country": "United States",
+      "baseUrl": "https://bbb.org",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 50,
+      "categories": {},
+      "excludedCategories": []
+    },
+    "europagesuk": {
+      "name": "Europages UK",
+      "enabled": true,
+      "region": "Europe",
+      "country": "United Kingdom",
+      "baseUrl": "https://europages.co.uk",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 50,
+      "categories": {},
+      "excludedCategories": []
+    },
+    "kompass": {
+      "name": "Kompass",
+      "enabled": false,
+      "region": "Europe",
+      "country": "Singapore",
+      "baseUrl": "https://sg.kompass.com",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 50,
+      "categories": {},
+      "excludedCategories": []
+    },
+    "cylexuk": {
+      "name": "Cylex UK",
+      "enabled": false,
+      "region": "Europe",
+      "country": "United Kingdom",
+      "baseUrl": "https://cylex-uk.co.uk",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 50,
+      "categories": {},
+      "excludedCategories": []
+    }, 
+    "cylexde": {
+      "name": "Cylex Germany",
+      "enabled": false,
+      "region": "Europe",
+      "country": "Germany",
+      "baseUrl": "https://cylex.de",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 50,
+      "categories": {},
+      "excludedCategories": []
+    },
+    "cylexfr": {
+      "name": "Cylex France",
+      "enabled": false,
+      "region": "Europe",
+      "country": "France",
+      "baseUrl": "https://cylex.fr",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 50,
+      "categories": {},
+      "excludedCategories": []
+    },
+    "businessmagnet": {
+      "name": "BusinessMagnet UK",
+      "enabled": false,
+      "region": "Europe",
+      "country": "United Kingdom",
+      "baseUrl": "https://businessmagnet.co.uk",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 50,
+      "categories": {},
+      "excludedCategories": []
+    },
+    "applegate": {
+      "name": "Applegate UK",
+      "enabled": false,
+      "region": "Europe",
+      "country": "United Kingdom",
+      "baseUrl": "https://applegate.co.uk",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 50,
+      "categories": {},
+      "excludedCategories": []
+    },
+    "yellouae": {
+      "name": "Yello UAE",
+      "enabled": false,
+      "region": "GCC",
+      "country": "UAE",
+      "baseUrl": "https://www.yello.ae",
+      "type": "whatsapp",
+      "delay": {
+        "min": 2000,
+        "max": 4000
+      },
+      "maxCompanies": 500,
+      "categories": {
+        "Technology & Software": [
+          "Travel Agents",
+          "Online Shopping",
+          "Marketplace",
+          "Artificial Intelligence"
+        ],
+        "Property & Real Estate": [
+          "Real Estate Agents",
+          "Commercial Property",
+          "Real Estate Developers",
+          "Property Management"
+        ],
+        "Professional & B2B Services": [
+          "Legal Services",
+          "Lawyers",
+          "Human Resources"
+        ],
+        "Medical & Dentistry": [
+          "Dentists",
+          "Doctors and Clinics"
+        ]
+      },
+      "excludedCategories": ["india", "indian"]
+    },
+    "yellowpagesuae": {
+      "name": "YellowPages UAE",
+      "enabled": false,
+      "region": "GCC",
+      "country": "UAE",
+      "baseUrl": "https://yellowpages.ae",
+      "type": "whatsapp",
+      "delay": {
+        "min": 2000,
+        "max": 4000
+      },
+      "maxCompanies": 100000,
+      "categories": {},
+      "excludedCategories": ["india", "indian"]
+    },
+    "yellowpagesqatar": {
+      "name": "YellowPages Qatar",
+      "enabled": false,
+      "region": "GCC",
+      "country": "Qatar",
+      "baseUrl": "https://yellowpages.qa",
+      "type": "whatsapp",
+      "delay": {
+        "min": 2000,
+        "max": 4000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Medical & Dentistry": [
+          "Dentists & Dental Clinics",
+          "Doctors & Clinics",
+          "Hospitals",
+          "Medical Centres"
+        ],
+        "Property & Real Estate": [
+          "Real Estate",
+          "Real Estate Agents"
+        ],
+        "Professional & B2B Services": [
+          "Accountants & Auditors",
+          "Lawyers & Legal Consultants",
+          "Consultants",
+          "Business Services"
+        ],
+        "Technology & Software": [
+          "Computer Services",
+          "Information Technology"
+        ]
+      },
+      "excludedCategories": ["india", "indian"]
+    },
+    "yellowpagesbahrain": {
+      "name": "YellowPages Bahrain",
+      "enabled": false,
+      "region": "GCC",
+      "country": "Bahrain",
+      "baseUrl": "https://bahrainyellowpagesonline.com",
+      "type": "whatsapp",
+      "delay": {
+        "min": 2000,
+        "max": 4000
+      },
+      "maxCompanies": 1000,
+      "categories": {
+        "Medical & Dentistry": [
+          "Medical & Clinics",
+          "Hospitals",
+          "Dentists"
+        ],
+        "Property & Real Estate": [
+          "Real Estate",
+          "Real Estate Agents"
+        ],
+        "Professional & B2B Services": [
+          "Business Services",
+          "Accountants",
+          "Lawyers & Legal Consultants",
+          "Consultants",
+          "Gift And Novelty Dealers"
+        ],
+        "Technology & Software": [
+          "Computer Services",
+          "Information Technology"
+        ],
+        "Logistics & Services": [
+          "Logistics",
+          "Transport"
+        ]
+      },
+      "excludedCategories": ["india", "indian"]
+    },
+    "arablocalsaudi": {
+      "name": "ArabLocal Saudi",
+      "enabled": false,
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "baseUrl": "https://arablocal.com",
+      "type": "whatsapp",
+      "delay": {
+        "min": 2000,
+        "max": 4000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Medical & Dentistry": [
+          "Doctors",
+          "Hospitals",
+          "Medical Clinics"
+        ],
+        "Professional & B2B Services": [
+          "Accounting",
+          "Business Services",
+          "Consultants"
+        ],
+        "Technology & Software": [
+          "Digital",
+          "Computer Services",
+          "Information Technology"
+        ],
+        "Property & Real Estate": [
+          "Real Estate"
+        ],
+        "Logistics & Services": [
+          "Logistics",
+          "Transport"
+        ]
+      },
+      "excludedCategories": ["india", "indian"]
+    },
+    "arablocaluae": {
+      "name": "ArabLocal UAE",
+      "enabled": false,
+      "region": "GCC",
+      "country": "United Arab Emirates",
+      "baseUrl": "https://uae.arablocal.com",
+      "type": "whatsapp",
+      "delay": {
+        "min": 2000,
+        "max": 4000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Medical & Dentistry": [
+          "Doctors",
+          "Hospitals",
+          "Medical Clinics",
+          "Dentists"
+        ],
+        "Professional & B2B Services": [
+          "Accounting",
+          "Business Services",
+          "Consultants"
+        ],
+        "Technology & Software": [
+          "Digital",
+          "Computer Services",
+          "Information Technology"
+        ],
+        "Property & Real Estate": [
+          "Real Estate"
+        ],
+        "Logistics & Services": [
+          "Logistics",
+          "Transport"
+        ]
+      },
+      "excludedCategories": ["india", "indian"]
+    },
+    "qataryp": {
+      "name": "QatarYP",
+      "enabled": false,
+      "region": "GCC",
+      "country": "Qatar",
+      "baseUrl": "https://www.qataryello.com",
+      "type": "whatsapp",
+      "delay": {
+        "min": 2000,
+        "max": 4000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Medical & Dentistry": ["Medical & Health", "Doctors", "Hospitals", "Medical Clinics"],
+        "Professional & B2B Services": ["Business Services", "Accounting", "Consultants", "B2B"],
+        "Technology & Software": ["Computer & Electronics", "Information Technology", "IT Services"],
+        "Property & Real Estate": ["Real Estate"],
+        "Logistics & Services": ["Logistics", "Transport"]
+      },
+      "excludedCategories": ["india", "indian"]
+    },
+    "omanyp": {
+      "name": "OmanYP",
+      "enabled": false,
+      "region": "GCC",
+      "country": "Oman",
+      "baseUrl": "https://omanyp.com",
+      "type": "whatsapp",
+      "delay": {
+        "min": 2000,
+        "max": 4000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Medical & Dentistry": [
+          "Doctors and Clinics",
+          "Dentists",
+          "Hospitals",
+          "Pharmacies",
+          "Medical Laboratories"
+        ],
+        "Professional & B2B Services": [
+          "General Business",
+          "Advertising",
+          "Consultants",
+          "Marketing",
+          "Human Resources",
+          "Public Relations",
+          "Event Management"
+        ],
+        "Technology & Software": [
+          "Communications",
+          "Computer Services",
+          "Software",
+          "Security Services",
+          "Audio Visual"
+        ],
+        "Property & Real Estate": [
+          "Real Estate",
+          "Property Management"
+        ],
+        "Logistics & Services": [
+          "Cargo",
+          "Courier Services",
+          "Customs Clearance",
+          "Shipping",
+          "Transport",
+          "Warehouses"
+        ],
+        "Construction & Industrial": [
+          "Building Contractors",
+          "Construction Companies",
+          "Engineering",
+          "Air Conditioning",
+          "Elevator"
+        ]
+      },
+      "excludedCategories": ["india", "indian"]
+    },
+    "angellist": {
+      "name": "AngelList",
+      "enabled": false,
+      "region": "USA/Canada",
+      "country": "United States",
+      "baseUrl": "https://wellfound.com",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Technology & Software": ["online pharmacy platforms"]
+      },
+      "excludedCategories": []
+    },
+    "zoominfo": {
+      "name": "ZoomInfo",
+      "enabled": false,
+      "region": "USA/Canada",
+      "country": "United States",
+      "baseUrl": "https://www.zoominfo.com",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Technology & Software": ["CBD e-commerce developers"]
+      },
+      "excludedCategories": []
+    },
+    "kompassinternational": {
+      "name": "Kompass International",
+      "enabled": false,
+      "region": "Europe",
+      "country": "International",
+      "baseUrl": "https://www.kompass.com",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Technology & Software": ["property management software devs"]
+      },
+      "excludedCategories": []
+    },
+    "pagesjaunes": {
+      "name": "PagesJaunes",
+      "enabled": false,
+      "region": "Europe",
+      "country": "France",
+      "baseUrl": "https://www.pagesjaunes.fr",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Technology & Software": ["supply chain management software providers"]
+      },
+      "excludedCategories": []
+    },
+    "infobel": {
+      "name": "Infobel",
+      "enabled": false,
+      "region": "Asia Pacific",
+      "country": "International",
+      "baseUrl": "https://www.infobel.com",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Technology & Software": ["health and wellness app devs"]
+      },
+      "excludedCategories": []
+    },
+    "paginasamarillascolombia": {
+      "name": "PaginasAmarillas Colombia",
+      "enabled": false,
+      "region": "South America",
+      "country": "Colombia",
+      "baseUrl": "https://www.paginasamarillas.com.co",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Technology & Software": ["property management software devs"]
+      },
+      "excludedCategories": []
+    },
+    "paginasamarillasargentina": {
+      "name": "PaginasAmarillas Argentina",
+      "enabled": false,
+      "region": "South America",
+      "country": "Argentina",
+      "baseUrl": "https://www.paginasamarillas.com.ar",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Technology & Software": ["supply chain management software providers"]
+      },
+      "excludedCategories": []
+    },
+    "paginasamarillasperu": {
+      "name": "PaginasAmarillas Peru",
+      "enabled": false,
+      "region": "South America",
+      "country": "Peru",
+      "baseUrl": "https://www.paginasamarillas.com.pe",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Technology & Software": ["gambling software developers"]
+      },
+      "excludedCategories": []
+    },
+    "yellowpageskenya": {
+      "name": "YellowPages Kenya",
+      "enabled": false,
+      "region": "Africa",
+      "country": "Kenya",
+      "baseUrl": "https://www.yellowpages.co.ke",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Technology & Software": ["P2P lending platform developers"]
+      },
+      "excludedCategories": []
+    },
+    "yellowpagesghana": {
+      "name": "YellowPages Ghana",
+      "enabled": false,
+      "region": "Africa",
+      "country": "Ghana",
+      "baseUrl": "https://www.yellowpages.com.gh",
+      "type": "email",
+      "delay": {
+        "min": 3000,
+        "max": 5000
+      },
+      "maxCompanies": 200,
+      "categories": {
+        "Technology & Software": ["blockchain development services"]
+      },
+      "excludedCategories": []
+    }
+  }
+}

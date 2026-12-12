@@ -1,0 +1,33 @@
+{
+  "email_accounts": [
+    
+     {
+      "email": "hades.onion@gmail.com",
+      "app_password": "kfrxgdbaxtxsuejz",
+      "provider": "gmail",
+      "daily_limit": 300
+    }, {
+      "email": "dadheechshreyansh@gmail.com",
+      "app_password": "luiueyiodqlmcdkw",
+      "provider": "gmail",
+      "daily_limit": 300
+    }, {
+      "email": "svkmshirpur@gmail.com",
+      "app_password": "lsxkslqgbtxoxrwc",
+      "provider": "gmail",
+      "daily_limit": 300
+    }, {
+      "email": "nodencedesign@gmail.com",
+      "app_password": "gddqrtfsgtfxkhvm",
+      "provider": "gmail",
+      "daily_limit": 300
+    }
+  ],
+  "settings": {
+    "max_concurrent_emails": 10,
+    "retry_attempts": 3,
+    "timeout_seconds": 30,
+    "bounce_check_email_subject": "hi",
+    "bounce_check_email_body": " "
+  }
+}

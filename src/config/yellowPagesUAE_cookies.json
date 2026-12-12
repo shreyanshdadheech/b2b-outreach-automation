@@ -1,0 +1,52 @@
+[
+  {
+    "name": "_gid",
+    "value": "GA1.2.2126524147.1768578515",
+    "domain": ".yellowpages.ae",
+    "path": "/",
+    "expires": 1768685006,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "NSC_ESNS",
+    "value": "000a3f80-ac4d-196a-9678-005056acccf3_1713054871_0841039778_00000000025769907693",
+    "domain": "www.yellowpages.ae",
+    "path": "/",
+    "expires": 1768598620.608286,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_gat_UA-30489829-1",
+    "value": "1",
+    "domain": ".yellowpages.ae",
+    "path": "/",
+    "expires": 1768598666,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_E7DPFNB1C5",
+    "value": "GS2.1.s1768593431$o3$g1$t1768598606$j59$l0$h0",
+    "domain": ".yellowpages.ae",
+    "path": "/",
+    "expires": 1803158606.455282,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.1.483656058.1768578515",
+    "domain": ".yellowpages.ae",
+    "path": "/",
+    "expires": 1803158606.455532,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

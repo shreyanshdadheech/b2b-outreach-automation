@@ -1,0 +1,128 @@
+{
+  "company": {
+    "name": "SDX VISION",
+    "website": "https://sdxvision.com",
+    "email": "hello@sdxvision.com",
+    "phone": "+91 7877712149",
+    "logo_url": "https://framerusercontent.com/images/OHzkboCr0E2LEj7C6vxpVKz2gps.png?width=439&height=121",
+    "tagline": "Stop Losing Revenue to Manual Work",
+    "mantra": "AI automation systems for service businesses drowning in scheduling chaos, missed follow ups, and admin overload. Your team is stuck on phones instead of doing work that makes money. We fix that.",
+    "description": "We build AI automation systems that help service businesses eliminate manual work, automate follow ups, and scale operations without adding headcount.",
+    "value_proposition": "We help service businesses stop drowning in scheduling chaos, missed follow ups, and admin overload. Our AI systems handle the repetitive work so your team can focus on work that makes money.",
+    "services": [
+      {
+        "name": "Operations Automation Systems",
+        "description": "Custom built automation that removes the repetitive work killing your teams productivity. Scheduling, dispatch, admin workflows, and error reduction handled without adding headcount.",
+        "features": ["Internal Visibility", "Exception Alerts", "Bespoke Logic"]
+      },
+      {
+        "name": "Autonomous Revenue Systems",
+        "description": "AI driven lead generation and follow up systems that run without oversight. Leads discovered, contacted, nurtured, and handed to your sales process automatically.",
+        "features": ["Support Load Reduction", "Reputation Control", "Escalations"]
+      },
+      {
+        "name": "B2B Project Outsourcing",
+        "description": "Offload overflow development to us with guaranteed delivery and transparent pricing. Perfect for agencies and consultancies that need reliable technical partners.",
+        "features": ["AI Automation", "App Development", "Support Systems"]
+      }
+    ],
+    "industries_served": [
+      "Service Businesses",
+      "Agencies",
+      "Consultancies",
+      "Contact Centers",
+      "Marketplaces",
+      "Trading Platforms"
+    ],
+    "case_studies": [
+      {
+        "client": "Bolster",
+        "backing": "Y Combinator S21",
+        "industry": "Construction Marketplace",
+        "description": "Platform for buying, selling, and managing residential construction projects",
+        "challenge": "Transforming the fragmented home construction industry by creating a transparent marketplace",
+        "solution": "Built core marketplace platform with user authentication, recommendation engine for matching materials and contractors, intuitive dashboards, and real-time search capabilities.",
+        "result": "MVP built in 3 weeks, helped clear Y Combinator interview round successfully",
+        "duration": "3 weeks to MVP"
+      },
+      {
+        "client": "Observe.Al",
+        "backing": "Y Combinator W24",
+        "industry": "Contact Center AI",
+        "description": "Conversational intelligence platform for contact centers",
+        "challenge": "Analyzing 100% of customer calls, coaching agents in real time, and automating QA workflows",
+        "solution": "Full stack architecture improvements, security hardening, comprehensive CRUD operations, and compliance features for enterprise requirements",
+        "result": "2 week development cycle, 80% user feedback improvement, 100% security success rate",
+        "duration": "2 weeks"
+      },
+      {
+        "client": "Government of India",
+        "industry": "Public Sector",
+        "description": "Department of Science and Technology",
+        "challenge": "Government digitization project",
+        "solution": "NFC Employee Verification System",
+        "result": "Successful deployment across government offices"
+      },
+      {
+        "client": "Idea (VI)",
+        "industry": "Telecommunications",
+        "description": "Telecom company",
+        "challenge": "Employee verification system",
+        "solution": "NFC based employee verification and tracking",
+        "result": "Streamlined employee management"
+      },
+      {
+        "client": "Eraya Capital",
+        "industry": "Investment Firm",
+        "description": "KCT Group Branch",
+        "challenge": "Investment management platform",
+        "solution": "Trading and portfolio management system",
+        "result": "Improved operational efficiency"
+      },
+      {
+        "client": "Shet",
+        "industry": "Marketplace",
+        "description": "Marketplace for homemade food",
+        "challenge": "Connecting home cooks with customers",
+        "solution": "Full marketplace platform with payments",
+        "result": "Successful launch and operations"
+      },
+      {
+        "client": "InShorts",
+        "industry": "Media",
+        "description": "News summary platform",
+        "challenge": "Content aggregation and summarization",
+        "solution": "AI powered news summarization",
+        "result": "Improved user engagement"
+      },
+      {
+        "client": "Imperio Markets",
+        "industry": "Trading",
+        "description": "Trading platform",
+        "challenge": "Real time trading infrastructure",
+        "solution": "High performance trading system",
+        "result": "Reliable trading operations"
+      },
+      {
+        "client": "Vayawear",
+        "industry": "Ecommerce",
+        "description": "Fashion and apparel",
+        "challenge": "Ecommerce operations",
+        "solution": "End to end ecommerce automation",
+        "result": "Streamlined operations"
+      }
+    ],
+    "social_links": {
+      "website": "https://sdxvision.com",
+      "linkedin": "",
+      "twitter": ""
+    },
+    "team": [
+      {
+        "name": "Shrey",
+        "role": "Founder",
+        "email": "ceo@sdx.vision"
+      }
+    ]
+  }
+}
